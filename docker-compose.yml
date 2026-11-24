@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16
+    command: ["postgres", "-c", "max_connections=50"]
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: loja
+    ports: ["5432:5432"]
+    volumes:
+      - ./sql:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d loja"]
+      interval: 3s
+      retries: 60
