@@ -3,7 +3,7 @@ import os
 import psycopg
 from psycopg_pool import ConnectionPool
 
-URL = os.getenv("DATABASE_URL", "postgresql://postgres:postgres@localhost:5432/loja")
+URL = os.getenv("DATABASE_URL", "postgresql://postgres:postgres@localhost:5433/loja")
 
 # Desliga o "prepared statement" automático do psycopg.
 # Sem isso o tempo das queries repetidas muda no meio do teste e atrapalha a comparação.
