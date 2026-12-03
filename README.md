@@ -4,6 +4,9 @@ PostgreSQL + Python 3.12 + Docker + uv, com DBeaver como cliente SQL. Um e-comme
 
 Este repositório tem as atividades. O passo a passo da aula está no GitBook do minicurso.
 
+## Link do Material
+https://pedro-23.gitbook.io/pedro-docs
+
 ## Setup rápido
 
 ```powershell
